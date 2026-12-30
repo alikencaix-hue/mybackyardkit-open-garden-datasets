@@ -1,0 +1,260 @@
+{
+  "source": "MyBackyardKit (https://mybackyardkit.com)",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "generated_at": "2026-12-25",
+  "count": 28,
+  "records": [
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "plants_per_sqft": 1,
+      "needs_trellis": true,
+      "companions": "basil; marigold; carrot; onion",
+      "conflicts": "corn",
+      "companion_tip": "Plant next to Basil or Marigolds to deter hornworms and boost flavor."
+    },
+    {
+      "id": "pepper",
+      "name": "Bell Pepper",
+      "plants_per_sqft": 1,
+      "needs_trellis": false,
+      "companions": "basil; onion; carrot; marigold",
+      "conflicts": "bean",
+      "companion_tip": "Loves Basil and Onions nearby; keep away from Bush Beans."
+    },
+    {
+      "id": "cucumber",
+      "name": "Cucumber",
+      "plants_per_sqft": 2,
+      "needs_trellis": true,
+      "companions": "bean; radish; marigold; lettuce",
+      "conflicts": "",
+      "companion_tip": "Train vertically on a trellis; Radishes nearby deter cucumber beetles."
+    },
+    {
+      "id": "lettuce",
+      "name": "Lettuce",
+      "plants_per_sqft": 4,
+      "needs_trellis": false,
+      "companions": "carrot; radish; strawberry; cucumber",
+      "conflicts": "",
+      "companion_tip": "Thrives in partial shade under taller Tomatoes or trellised Cucumbers."
+    },
+    {
+      "id": "carrot",
+      "name": "Carrot",
+      "plants_per_sqft": 16,
+      "needs_trellis": false,
+      "companions": "tomato; onion; lettuce; bean",
+      "conflicts": "",
+      "companion_tip": "Onions mask carrot scent from carrot rust flies; loosens soil for neighbors."
+    },
+    {
+      "id": "radish",
+      "name": "Radish",
+      "plants_per_sqft": 16,
+      "needs_trellis": false,
+      "companions": "cucumber; lettuce; spinach; carrot",
+      "conflicts": "",
+      "companion_tip": "Harvests in 25 days—ideal fast filler between slower Tomatoes or Peppers."
+    },
+    {
+      "id": "spinach",
+      "name": "Spinach",
+      "plants_per_sqft": 9,
+      "needs_trellis": false,
+      "companions": "strawberry; radish; bean; lettuce",
+      "conflicts": "",
+      "companion_tip": "Cool-season groundcover that shades soil and suppresses weeds."
+    },
+    {
+      "id": "basil",
+      "name": "Sweet Basil",
+      "plants_per_sqft": 4,
+      "needs_trellis": false,
+      "companions": "tomato; pepper; marigold",
+      "conflicts": "",
+      "companion_tip": "Top companion for Tomatoes & Peppers; pinch flower buds for bushy growth."
+    },
+    {
+      "id": "bean",
+      "name": "Bush Beans",
+      "plants_per_sqft": 9,
+      "needs_trellis": false,
+      "companions": "cucumber; carrot; strawberry; corn",
+      "conflicts": "onion; pepper",
+      "companion_tip": "Fixes natural nitrogen in soil for heavy feeders; keep away from Onions."
+    },
+    {
+      "id": "onion",
+      "name": "Scallions",
+      "plants_per_sqft": 16,
+      "needs_trellis": false,
+      "companions": "tomato; pepper; carrot; lettuce",
+      "conflicts": "bean",
+      "companion_tip": "Strong scent confuses aphids and carrot flies; avoid planting beside Beans."
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "plants_per_sqft": 4,
+      "needs_trellis": false,
+      "companions": "spinach; lettuce; bean; onion",
+      "conflicts": "",
+      "companion_tip": "Great border plant along the front edge of raised beds."
+    },
+    {
+      "id": "marigold",
+      "name": "Marigold",
+      "plants_per_sqft": 4,
+      "needs_trellis": false,
+      "companions": "tomato; pepper; cucumber; basil",
+      "conflicts": "",
+      "companion_tip": "Roots suppress bad soil nematodes while flowers attract pollinators."
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic",
+      "plants_per_sqft": 9,
+      "needs_trellis": false,
+      "companions": "tomato; pepper; carrot; strawberry; broccoli",
+      "conflicts": "bean; peas",
+      "companion_tip": "Repels aphids and spider mites around Tomatoes and Brassicas; keep away from Beans and Peas."
+    },
+    {
+      "id": "zucchini",
+      "name": "Zucchini",
+      "plants_per_sqft": 0.25,
+      "needs_trellis": false,
+      "companions": "corn; bean; marigold; nasturtium",
+      "conflicts": "potato",
+      "companion_tip": "Needs 2×2 ft (4 sq ft) per plant on a sunny bed edge; Nasturtiums nearby trap squash bugs."
+    },
+    {
+      "id": "broccoli",
+      "name": "Broccoli",
+      "plants_per_sqft": 1,
+      "needs_trellis": false,
+      "companions": "onion; garlic; marigold; beet; nasturtium",
+      "conflicts": "tomato; strawberry",
+      "companion_tip": "Pair with Garlic or Onions to deter cabbage moths; avoid planting right next to Tomatoes."
+    },
+    {
+      "id": "kale",
+      "name": "Kale",
+      "plants_per_sqft": 1,
+      "needs_trellis": false,
+      "companions": "onion; garlic; beet; marigold; nasturtium",
+      "conflicts": "tomato; strawberry",
+      "companion_tip": "Frost-hardy supergreen; benefits from aromatic Onion/Garlic neighbors."
+    },
+    {
+      "id": "cabbage",
+      "name": "Cabbage",
+      "plants_per_sqft": 1,
+      "needs_trellis": false,
+      "companions": "onion; garlic; beet; marigold",
+      "conflicts": "tomato; strawberry",
+      "companion_tip": "Keep aromatic herbs or Marigolds nearby to confuse cabbage white butterflies."
+    },
+    {
+      "id": "peas",
+      "name": "Snap Peas",
+      "plants_per_sqft": 8,
+      "needs_trellis": true,
+      "companions": "carrot; radish; cucumber; lettuce; corn",
+      "conflicts": "onion; garlic; chives",
+      "companion_tip": "Fixes nitrogen on a north-edge trellis; keep away from Onions, Garlic, and Chives."
+    },
+    {
+      "id": "beet",
+      "name": "Beets",
+      "plants_per_sqft": 9,
+      "needs_trellis": false,
+      "companions": "onion; garlic; lettuce; broccoli; kale",
+      "conflicts": "bean",
+      "companion_tip": "Great neighbor for Brassicas and Lettuce; keep away from pole/bush Beans."
+    },
+    {
+      "id": "potato",
+      "name": "Potatoes",
+      "plants_per_sqft": 1,
+      "needs_trellis": false,
+      "companions": "bean; corn; marigold; cabbage",
+      "conflicts": "tomato; cucumber; zucchini",
+      "companion_tip": "Keep away from Tomatoes (shared blight risk); Bush Beans and Marigolds are great partners."
+    },
+    {
+      "id": "eggplant",
+      "name": "Eggplant",
+      "plants_per_sqft": 1,
+      "needs_trellis": false,
+      "companions": "basil; marigold; bean; pepper; spinach",
+      "conflicts": "",
+      "companion_tip": "Heat-loving crop that thrives beside Basil, Marigolds, and Bush Beans."
+    },
+    {
+      "id": "corn",
+      "name": "Sweet Corn",
+      "plants_per_sqft": 4,
+      "needs_trellis": false,
+      "companions": "bean; zucchini; cucumber; peas",
+      "conflicts": "tomato",
+      "companion_tip": "Plant in a block of at least 4 squares for wind pollination (classic Three Sisters with Beans & Squash)."
+    },
+    {
+      "id": "arugula",
+      "name": "Arugula",
+      "plants_per_sqft": 9,
+      "needs_trellis": false,
+      "companions": "carrot; lettuce; beet; onion",
+      "conflicts": "",
+      "companion_tip": "Fast cool-season peppery green; harvest baby leaves in 30 days."
+    },
+    {
+      "id": "swiss-chard",
+      "name": "Swiss Chard",
+      "plants_per_sqft": 4,
+      "needs_trellis": false,
+      "companions": "onion; garlic; bean; cabbage",
+      "conflicts": "",
+      "companion_tip": "Cut-and-come-again leafy green that handles summer heat better than Spinach."
+    },
+    {
+      "id": "cilantro",
+      "name": "Cilantro",
+      "plants_per_sqft": 9,
+      "needs_trellis": false,
+      "companions": "tomato; pepper; spinach; bean",
+      "conflicts": "",
+      "companion_tip": "Attracts beneficial hoverflies and parasitic wasps; loves afternoon shade from Tomatoes."
+    },
+    {
+      "id": "chives",
+      "name": "Chives",
+      "plants_per_sqft": 16,
+      "needs_trellis": false,
+      "companions": "tomato; carrot; pepper; broccoli",
+      "conflicts": "bean; peas",
+      "companion_tip": "Perennial border herb that deters aphids and improves Carrot & Tomato vigor."
+    },
+    {
+      "id": "parsley",
+      "name": "Parsley",
+      "plants_per_sqft": 4,
+      "needs_trellis": false,
+      "companions": "tomato; pepper; carrot; corn",
+      "conflicts": "",
+      "companion_tip": "Attracts hoverflies and swallowtail pollinators around Tomatoes and Peppers."
+    },
+    {
+      "id": "nasturtium",
+      "name": "Nasturtium",
+      "plants_per_sqft": 2,
+      "needs_trellis": false,
+      "companions": "zucchini; cucumber; tomato; broccoli; kale",
+      "conflicts": "",
+      "companion_tip": "Edible trap crop that pulls aphids and squash bugs away from your main vegetables."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+id,name,season,rec_height_min_in,rec_height_max_in,scalp_threshold_in,new_lawn_lbs_per_1000sqft,overseed_lbs_per_1000sqft,sod_only,summary
+tall-fescue,Tall Fescue,cool,3,4,2.5,7,4,false,Deep-rooted cool-season favorite; tall mowing shades out crabgrass.
+kentucky-bluegrass,Kentucky Bluegrass,cool,2.5,3.5,2,3,1.5,false,Self-spreading lush turf prized for crisp ballpark stripes.
+bermuda,Bermuda Grass,warm,1,2,0.75,2,1,false,"Heat-loving, traffic-tolerant turf; thrives when mowed low and often."
+zoysia,Zoysia Grass,warm,1,2.5,0.75,2,1,false,Dense carpet-like warm-season turf with low water needs.
+st-augustine,St. Augustine,warm,3,4,2.5,0,0,true,Thick coastal warm-season turf; established via sod or plugs only.

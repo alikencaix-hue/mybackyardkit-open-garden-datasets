@@ -1,0 +1,29 @@
+id,name,plants_per_sqft,needs_trellis,companions,conflicts,companion_tip
+tomato,Tomato,1,true,basil; marigold; carrot; onion,corn,Plant next to Basil or Marigolds to deter hornworms and boost flavor.
+pepper,Bell Pepper,1,false,basil; onion; carrot; marigold,bean,Loves Basil and Onions nearby; keep away from Bush Beans.
+cucumber,Cucumber,2,true,bean; radish; marigold; lettuce,,Train vertically on a trellis; Radishes nearby deter cucumber beetles.
+lettuce,Lettuce,4,false,carrot; radish; strawberry; cucumber,,Thrives in partial shade under taller Tomatoes or trellised Cucumbers.
+carrot,Carrot,16,false,tomato; onion; lettuce; bean,,Onions mask carrot scent from carrot rust flies; loosens soil for neighbors.
+radish,Radish,16,false,cucumber; lettuce; spinach; carrot,,Harvests in 25 days—ideal fast filler between slower Tomatoes or Peppers.
+spinach,Spinach,9,false,strawberry; radish; bean; lettuce,,Cool-season groundcover that shades soil and suppresses weeds.
+basil,Sweet Basil,4,false,tomato; pepper; marigold,,Top companion for Tomatoes & Peppers; pinch flower buds for bushy growth.
+bean,Bush Beans,9,false,cucumber; carrot; strawberry; corn,onion; pepper,Fixes natural nitrogen in soil for heavy feeders; keep away from Onions.
+onion,Scallions,16,false,tomato; pepper; carrot; lettuce,bean,Strong scent confuses aphids and carrot flies; avoid planting beside Beans.
+strawberry,Strawberry,4,false,spinach; lettuce; bean; onion,,Great border plant along the front edge of raised beds.
+marigold,Marigold,4,false,tomato; pepper; cucumber; basil,,Roots suppress bad soil nematodes while flowers attract pollinators.
+garlic,Garlic,9,false,tomato; pepper; carrot; strawberry; broccoli,bean; peas,Repels aphids and spider mites around Tomatoes and Brassicas; keep away from Beans and Peas.
+zucchini,Zucchini,0.25,false,corn; bean; marigold; nasturtium,potato,Needs 2×2 ft (4 sq ft) per plant on a sunny bed edge; Nasturtiums nearby trap squash bugs.
+broccoli,Broccoli,1,false,onion; garlic; marigold; beet; nasturtium,tomato; strawberry,Pair with Garlic or Onions to deter cabbage moths; avoid planting right next to Tomatoes.
+kale,Kale,1,false,onion; garlic; beet; marigold; nasturtium,tomato; strawberry,Frost-hardy supergreen; benefits from aromatic Onion/Garlic neighbors.
+cabbage,Cabbage,1,false,onion; garlic; beet; marigold,tomato; strawberry,Keep aromatic herbs or Marigolds nearby to confuse cabbage white butterflies.
+peas,Snap Peas,8,true,carrot; radish; cucumber; lettuce; corn,onion; garlic; chives,"Fixes nitrogen on a north-edge trellis; keep away from Onions, Garlic, and Chives."
+beet,Beets,9,false,onion; garlic; lettuce; broccoli; kale,bean,Great neighbor for Brassicas and Lettuce; keep away from pole/bush Beans.
+potato,Potatoes,1,false,bean; corn; marigold; cabbage,tomato; cucumber; zucchini,Keep away from Tomatoes (shared blight risk); Bush Beans and Marigolds are great partners.
+eggplant,Eggplant,1,false,basil; marigold; bean; pepper; spinach,,"Heat-loving crop that thrives beside Basil, Marigolds, and Bush Beans."
+corn,Sweet Corn,4,false,bean; zucchini; cucumber; peas,tomato,Plant in a block of at least 4 squares for wind pollination (classic Three Sisters with Beans & Squash).
+arugula,Arugula,9,false,carrot; lettuce; beet; onion,,Fast cool-season peppery green; harvest baby leaves in 30 days.
+swiss-chard,Swiss Chard,4,false,onion; garlic; bean; cabbage,,Cut-and-come-again leafy green that handles summer heat better than Spinach.
+cilantro,Cilantro,9,false,tomato; pepper; spinach; bean,,Attracts beneficial hoverflies and parasitic wasps; loves afternoon shade from Tomatoes.
+chives,Chives,16,false,tomato; carrot; pepper; broccoli,bean; peas,Perennial border herb that deters aphids and improves Carrot & Tomato vigor.
+parsley,Parsley,4,false,tomato; pepper; carrot; corn,,Attracts hoverflies and swallowtail pollinators around Tomatoes and Peppers.
+nasturtium,Nasturtium,2,false,zucchini; cucumber; tomato; broccoli; kale,,Edible trap crop that pulls aphids and squash bugs away from your main vegetables.

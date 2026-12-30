@@ -1,0 +1,68 @@
+{
+  "source": "MyBackyardKit (https://mybackyardkit.com)",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "generated_at": "2026-12-25",
+  "count": 5,
+  "records": [
+    {
+      "id": "tall-fescue",
+      "name": "Tall Fescue",
+      "season": "cool",
+      "rec_height_min_in": 3,
+      "rec_height_max_in": 4,
+      "scalp_threshold_in": 2.5,
+      "new_lawn_lbs_per_1000sqft": 7,
+      "overseed_lbs_per_1000sqft": 4,
+      "sod_only": false,
+      "summary": "Deep-rooted cool-season favorite; tall mowing shades out crabgrass."
+    },
+    {
+      "id": "kentucky-bluegrass",
+      "name": "Kentucky Bluegrass",
+      "season": "cool",
+      "rec_height_min_in": 2.5,
+      "rec_height_max_in": 3.5,
+      "scalp_threshold_in": 2,
+      "new_lawn_lbs_per_1000sqft": 3,
+      "overseed_lbs_per_1000sqft": 1.5,
+      "sod_only": false,
+      "summary": "Self-spreading lush turf prized for crisp ballpark stripes."
+    },
+    {
+      "id": "bermuda",
+      "name": "Bermuda Grass",
+      "season": "warm",
+      "rec_height_min_in": 1,
+      "rec_height_max_in": 2,
+      "scalp_threshold_in": 0.75,
+      "new_lawn_lbs_per_1000sqft": 2,
+      "overseed_lbs_per_1000sqft": 1,
+      "sod_only": false,
+      "summary": "Heat-loving, traffic-tolerant turf; thrives when mowed low and often."
+    },
+    {
+      "id": "zoysia",
+      "name": "Zoysia Grass",
+      "season": "warm",
+      "rec_height_min_in": 1,
+      "rec_height_max_in": 2.5,
+      "scalp_threshold_in": 0.75,
+      "new_lawn_lbs_per_1000sqft": 2,
+      "overseed_lbs_per_1000sqft": 1,
+      "sod_only": false,
+      "summary": "Dense carpet-like warm-season turf with low water needs."
+    },
+    {
+      "id": "st-augustine",
+      "name": "St. Augustine",
+      "season": "warm",
+      "rec_height_min_in": 3,
+      "rec_height_max_in": 4,
+      "scalp_threshold_in": 2.5,
+      "new_lawn_lbs_per_1000sqft": 0,
+      "overseed_lbs_per_1000sqft": 0,
+      "sod_only": true,
+      "summary": "Thick coastal warm-season turf; established via sod or plugs only."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+id,name,category,material_type,cn_ratio,overall_verdict,cold_pile,hot_pile,worm_bin,bokashi,industrial,decomp_time
+coffee-grounds,Coffee Grounds,kitchen,green,20,yes,yes,yes,yes,yes,yes,2–3 months
+banana-peel,Banana Peels,kitchen,green,18,yes,yes,yes,yes,yes,yes,2–5 weeks
+avocado-pit,Avocado Pits & Skins,kitchen,brown,35,caution,caution,yes,caution,yes,yes,6–18 months
+citrus-peels,Citrus Peels (Orange / Lemon),kitchen,green,18,caution,caution,yes,no,yes,yes,3–6 months
+eggshells,Eggshells,kitchen,brown,,yes,yes,yes,yes,yes,yes,6–12 months
+pizza-box,Greasy Pizza Boxes,packaging,brown,350,yes,yes,yes,yes,caution,yes,2–3 months
+pla-cup,"PLA ""Compostable"" Bioplastic Cup",packaging,avoid,,no,no,no,no,no,yes,90 days (industrial) / 5+ yrs (home)
+tea-bags,Tea Bags & Loose Tea,kitchen,green,15,caution,caution,caution,caution,yes,yes,1–2 months (leaves)
+meat-bones,"Meat, Fish & Bones",tricky,green,10,no,no,caution,no,yes,yes,2–4 weeks (Bokashi)
+cheese-dairy,Cheese & Dairy Products,tricky,green,12,no,no,caution,no,yes,yes,3–6 weeks (Bokashi)
+cardboard-brown,Plain Brown Cardboard,packaging,brown,350,yes,yes,yes,yes,no,yes,2–3 months
+autumn-leaves,Dry Autumn Leaves,yard,brown,60,yes,yes,yes,yes,no,yes,3–6 months
+grass-clippings,Fresh Grass Clippings,yard,green,17,yes,yes,yes,caution,yes,yes,3–6 weeks
+onion-garlic,Onion & Garlic Skins,kitchen,green,20,caution,yes,yes,no,yes,yes,2–4 months
+paper-towels,Paper Towels & Napkins,packaging,brown,150,yes,yes,yes,yes,caution,yes,2–4 weeks
+dog-poop,Dog & Cat Waste,tricky,avoid,15,no,no,no,no,caution,no,Do not use on food gardens
+sawdust,Untreated Sawdust & Wood Shavings,yard,brown,400,yes,yes,yes,caution,no,yes,4–8 months
+wine-cork,Natural Wine Corks,packaging,brown,200,caution,caution,yes,no,no,yes,1–2 years
+apple-cores,Apple Cores & Peels,kitchen,green,20,yes,yes,yes,yes,yes,yes,2–4 weeks
+potato-peels,Potato Peels & Scraps,kitchen,green,18,yes,caution,yes,yes,yes,yes,3–6 weeks
+tomato-scraps,Tomatoes & Tomato Seeds,kitchen,green,15,caution,caution,yes,yes,yes,yes,2–4 weeks
+rice-pasta,Cooked Rice & Pasta,kitchen,green,15,caution,no,caution,caution,yes,yes,2–4 weeks (Bokashi)
+bread-baked,Bread & Baked Goods,kitchen,green,18,caution,no,caution,caution,yes,yes,2–5 weeks
+cooking-oil,Cooking Oil & Bacon Grease,kitchen,avoid,,no,no,no,no,caution,caution,Coat & suffocate microbes
+peanut-shells,Peanut Shells,kitchen,brown,40,yes,yes,yes,yes,caution,yes,3–6 months
+walnut-shells,Walnut & Pecan Shells,kitchen,brown,100,caution,caution,caution,no,no,yes,2–3 years
+watermelon-rind,Watermelon & Melon Rinds,kitchen,green,15,yes,yes,yes,yes,yes,yes,2–4 weeks
+corn-cobs,Corn Cobs & Husks,kitchen,brown,60,yes,caution,yes,caution,caution,yes,6–12 months (whole)
+pineapple-tops,Pineapple Tops & Skins,kitchen,green,22,yes,yes,yes,caution,yes,yes,2–4 months
+coffee-pods,Coffee Pods & K-Cups,kitchen,avoid,,no,no,no,no,no,caution,Plastic/foil shell never breaks down
+egg-cartons,Cardboard Egg Cartons,packaging,brown,200,yes,yes,yes,yes,no,yes,1–2 months
+dryer-lint,Dryer Lint,packaging,avoid,,no,no,no,no,no,no,Leaves polyester microplastics
+toilet-paper-rolls,Toilet Paper & Towel Tubes,packaging,brown,150,yes,yes,yes,yes,no,yes,4–8 weeks
+receipts-thermal,Thermal Paper Receipts,packaging,avoid,,no,no,no,no,no,no,Contains BPA / BPS chemicals
+compostable-bags,"""Compostable"" Trash Bags",packaging,avoid,,caution,no,caution,no,no,yes,90 days (industrial) / 2+ yrs (home)
+tissue-used,Used Facial Tissues,packaging,brown,140,caution,caution,yes,caution,no,yes,2–4 weeks
+newspaper,Newspaper & Kraft Paper,packaging,brown,175,yes,yes,yes,yes,no,yes,1–3 months
+bamboo-skewers,Bamboo Skewers & Chopsticks,packaging,brown,300,caution,caution,yes,no,no,yes,1–2 years
+cotton-balls,100% Cotton Balls & Swabs,packaging,brown,150,caution,yes,yes,yes,no,yes,1–4 months
+pine-needles,Pine Needles,yard,brown,80,yes,caution,yes,caution,no,yes,6–12 months
+wood-ash,Fireplace Wood Ash,yard,brown,,caution,caution,caution,no,no,yes,Mineral additive (instant)
+wood-chips,Natural Wood Chips & Bark,yard,brown,400,yes,caution,yes,caution,no,yes,6–18 months
+dandelions-weeds,Dandelions & Garden Weeds,yard,green,16,caution,caution,yes,yes,yes,yes,3–6 weeks
+tomato-blight,Diseased Plant Leaves (Blight),yard,avoid,20,no,no,caution,no,no,yes,Pathogens survive cold piles
+chicken-manure,Chicken & Herbivore Manure,yard,green,10,yes,caution,yes,caution,no,yes,2–4 months (must age)
+human-pet-hair,Human & Pet Hair / Fur,tricky,green,4,yes,caution,yes,yes,no,yes,6–12 months
+cat-litter,Cat Litter (Clay vs Plant),tricky,avoid,,no,no,no,no,no,no,Clay never breaks down; pathogen risk
+glossy-magazines,Glossy Magazines & Flyers,tricky,avoid,,no,no,no,no,no,no,Clay/plastic coatings & metallic inks
+charcoal-ash,BBQ Charcoal Briquette Ash,tricky,avoid,,no,no,no,no,no,no,Contains petroleum binders & chemicals
+vacuum-dust,Vacuum Cleaner Dust,tricky,avoid,,no,no,no,no,no,no,Concentrated microplastics & carpet fibers
